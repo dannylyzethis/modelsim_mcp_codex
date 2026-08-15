@@ -1,0 +1,27 @@
+{
+  "name": "modelsim-mcp-server",
+  "version": "0.1.0",
+  "description": "MCP server for ModelSim and Questa simulation workflows",
+  "type": "module",
+  "bin": {
+    "modelsim-mcp-server": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/index.ts",
+    "start": "node dist/index.js",
+    "typecheck": "tsc --noEmit"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/server": "latest",
+    "zod": "latest"
+  },
+  "devDependencies": {
+    "@types/node": "latest",
+    "tsx": "latest",
+    "typescript": "latest"
+  }
+}

@@ -1,0 +1,13 @@
+[mcp_servers.modelsim]
+command = 'C:\Program Files\nodejs\node.exe'
+args = ['C:\Projects\modelsim-mcp-server\dist\index.js']
+cwd = 'C:\Projects'
+tool_timeout_sec = 7200
+
+[mcp_servers.modelsim.env]
+MODELSIM_MCP_WORKSPACE = 'C:\Projects'
+MODELSIM_VLIB = 'C:\intelFPGA\18.1\modelsim_ase\win32aloem\vlib.exe'
+MODELSIM_VMAP = 'C:\intelFPGA\18.1\modelsim_ase\win32aloem\vmap.exe'
+MODELSIM_VLOG = 'C:\intelFPGA\18.1\modelsim_ase\win32aloem\vlog.exe'
+MODELSIM_VCOM = 'C:\intelFPGA\18.1\modelsim_ase\win32aloem\vcom.exe'
+MODELSIM_VSIM = 'C:\intelFPGA\18.1\modelsim_ase\win32aloem\vsim.exe'
